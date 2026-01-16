@@ -1,0 +1,549 @@
+/**
+ * Custom Styles
+ * Saveurs du Cameroun
+ */
+
+/* =============================================
+   CSS Variables / Color Scheme
+   ============================================= */
+:root {
+    --primary-color: #D4A373;
+    --secondary-color: #CCD5AE;
+    --accent-color: #E9C46A;
+    --dark-color: #2C3E50;
+    --light-color: #FEFAE0;
+    --text-dark: #333333;
+    --text-light: #666666;
+}
+
+/* =============================================
+   Global Styles
+   ============================================= */
+body {
+    font-family: 'Open Sans', sans-serif;
+    color: var(--text-dark);
+    background-color: #FAFAFA;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+}
+
+a {
+    color: var(--primary-color);
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--accent-color);
+}
+
+/* =============================================
+   Navbar Styles
+   ============================================= */
+.navbar {
+    padding: 0.8rem 0;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand .brand-text {
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+    font-size: 1.3rem;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+    color: rgba(255, 255, 255, 0.85);
+    padding: 0.5rem 1rem;
+    transition: all 0.3s ease;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover,
+.navbar-dark .navbar-nav .nav-link.active {
+    color: var(--accent-color);
+}
+
+.navbar .dropdown-menu {
+    border: none;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.navbar .dropdown-item:hover {
+    background-color: var(--accent-color);
+    color: var(--dark-color);
+}
+
+/* =============================================
+   Hero / Carousel Styles
+   ============================================= */
+.hero-carousel .carousel-item {
+    height: 70vh;
+    min-height: 400px;
+    max-height: 600px;
+}
+
+.hero-carousel .carousel-item img {
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+}
+
+.hero-carousel .carousel-caption {
+    bottom: 50%;
+    transform: translateY(50%);
+    background: rgba(0, 0, 0, 0.5);
+    padding: 2rem;
+    border-radius: 10px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.hero-carousel .carousel-caption h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.hero-carousel .carousel-caption p {
+    font-size: 1.1rem;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    width: 5%;
+}
+
+.carousel-indicators button {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+/* =============================================
+   Section Styles
+   ============================================= */
+.section-title {
+    position: relative;
+    margin-bottom: 3rem;
+    text-align: center;
+}
+
+.section-title h2 {
+    font-size: 2.5rem;
+    color: var(--dark-color);
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 3px;
+    background: var(--accent-color);
+    margin: 1rem auto 0;
+}
+
+/* =============================================
+   Meal Cards
+   ============================================= */
+.meal-card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    height: 100%;
+}
+
+.meal-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.meal-card .card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+.meal-card .card-body {
+    padding: 1.5rem;
+}
+
+.meal-card .card-title {
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem;
+}
+
+.meal-card .card-text {
+    color: var(--text-light);
+    font-size: 0.9rem;
+}
+
+.meal-card .price {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+.meal-card .btn-add-cart {
+    background-color: var(--accent-color);
+    border: none;
+    color: var(--dark-color);
+    font-weight: 600;
+    padding: 0.5rem 1.5rem;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+}
+
+.meal-card .btn-add-cart:hover {
+    background-color: var(--primary-color);
+    color: white;
+    transform: scale(1.05);
+}
+
+/* =============================================
+   Menu Page - Tabs
+   ============================================= */
+.menu-tabs .nav-tabs {
+    border: none;
+    justify-content: center;
+    margin-bottom: 2rem;
+}
+
+.menu-tabs .nav-tabs .nav-link {
+    border: 2px solid var(--accent-color);
+    border-radius: 30px;
+    padding: 0.75rem 2rem;
+    margin: 0.25rem;
+    color: var(--dark-color);
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.menu-tabs .nav-tabs .nav-link:hover {
+    background-color: var(--accent-color);
+    color: var(--dark-color);
+}
+
+.menu-tabs .nav-tabs .nav-link.active {
+    background-color: var(--accent-color);
+    border-color: var(--accent-color);
+    color: var(--dark-color);
+}
+
+/* =============================================
+   About Page
+   ============================================= */
+.about-section {
+    padding: 4rem 0;
+}
+
+.about-image {
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.team-card {
+    text-align: center;
+    padding: 2rem;
+}
+
+.team-card img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid var(--accent-color);
+    margin-bottom: 1rem;
+}
+
+/* =============================================
+   Forms (Login, Register)
+   ============================================= */
+.auth-form {
+    max-width: 450px;
+    margin: 3rem auto;
+    padding: 2.5rem;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.auth-form h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: var(--dark-color);
+}
+
+.auth-form .form-control {
+    padding: 0.75rem 1rem;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+
+.auth-form .form-control:focus {
+    border-color: var(--accent-color);
+    box-shadow: 0 0 0 0.2rem rgba(233, 196, 106, 0.25);
+}
+
+.auth-form .btn-primary {
+    background-color: var(--accent-color);
+    border: none;
+    color: var(--dark-color);
+    font-weight: 600;
+    padding: 0.75rem;
+    border-radius: 10px;
+    width: 100%;
+}
+
+.auth-form .btn-primary:hover {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+/* =============================================
+   Cart Page
+   ============================================= */
+.cart-table {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.cart-table th {
+    background-color: var(--dark-color);
+    color: white;
+    padding: 1rem;
+}
+
+.cart-table td {
+    padding: 1rem;
+    vertical-align: middle;
+}
+
+.cart-table img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.cart-summary {
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.cart-summary .total {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+/* =============================================
+   Checkout Page
+   ============================================= */
+.payment-option {
+    border: 2px solid #ddd;
+    border-radius: 15px;
+    padding: 1.5rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.payment-option:hover {
+    border-color: var(--accent-color);
+}
+
+.payment-option.selected {
+    border-color: var(--accent-color);
+    background-color: rgba(233, 196, 106, 0.1);
+}
+
+.payment-option i {
+    font-size: 3rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+/* =============================================
+   Receipt Page
+   ============================================= */
+.receipt {
+    max-width: 600px;
+    margin: 2rem auto;
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.receipt-header {
+    text-align: center;
+    border-bottom: 2px dashed #ddd;
+    padding-bottom: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.receipt-header img {
+    height: 80px;
+    margin-bottom: 1rem;
+}
+
+.receipt-items {
+    border-bottom: 2px dashed #ddd;
+    padding-bottom: 1rem;
+    margin-bottom: 1rem;
+}
+
+.receipt-total {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+/* =============================================
+   Featured Section
+   ============================================= */
+.featured-section {
+    background: linear-gradient(135deg, var(--light-color) 0%, #fff 100%);
+    padding: 5rem 0;
+}
+
+/* =============================================
+   Call to Action
+   ============================================= */
+.cta-section {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+                url('../images/Restaurant Interior.jpg') center/cover;
+    padding: 5rem 0;
+    color: white;
+    text-align: center;
+}
+
+.cta-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.cta-section .btn {
+    padding: 1rem 2.5rem;
+    font-size: 1.1rem;
+    border-radius: 30px;
+}
+
+/* =============================================
+   Back to Top Button
+   ============================================= */
+#backToTop {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    display: none;
+    z-index: 1000;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+#backToTop:hover {
+    transform: translateY(-5px);
+}
+
+/* =============================================
+   Animations
+   ============================================= */
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* =============================================
+   Footer
+   ============================================= */
+footer {
+    background-color: var(--dark-color);
+}
+
+footer a:hover {
+    color: var(--accent-color) !important;
+}
+
+/* =============================================
+   Responsive Adjustments
+   ============================================= */
+@media (max-width: 768px) {
+    .hero-carousel .carousel-item {
+        height: 50vh;
+    }
+
+    .hero-carousel .carousel-caption {
+        padding: 1rem;
+    }
+
+    .hero-carousel .carousel-caption h2 {
+        font-size: 1.5rem;
+    }
+
+    .section-title h2 {
+        font-size: 2rem;
+    }
+
+    .navbar-brand .brand-text {
+        font-size: 1rem;
+    }
+
+    .meal-card .card-img-top {
+        height: 150px;
+    }
+}
+
+/* =============================================
+   Quantity Input
+   ============================================= */
+.quantity-input {
+    display: flex;
+    align-items: center;
+}
+
+.quantity-input button {
+    width: 35px;
+    height: 35px;
+    border: 1px solid #ddd;
+    background: #f8f9fa;
+    font-weight: bold;
+}
+
+.quantity-input input {
+    width: 50px;
+    text-align: center;
+    border: 1px solid #ddd;
+    height: 35px;
+}
+
+/* =============================================
+   Empty State
+   ============================================= */
+.empty-state {
+    text-align: center;
+    padding: 4rem 2rem;
+}
+
+.empty-state i {
+    font-size: 5rem;
+    color: #ddd;
+    margin-bottom: 1rem;
+}
+
+.empty-state h3 {
+    color: var(--text-light);
+}
